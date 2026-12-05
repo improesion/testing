@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Catalogue — GG Beauty</title>
+  <meta name="description" content="Browse the complete GG Beauty personal care catalogue: Honey Wax Gold, Body & Leg Wax Strips, Ready-to-Use Glycerin, and Rose Water Toner." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="products">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumbs" style="margin-bottom:12px;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Products</span>
+        </div>
+        <span class="eyebrow eyebrow--gold">Curated Collection</span>
+        <h1 class="h1-page" style="margin-top:8px;">Product Catalogue</h1>
+        <p class="lead-copy" style="margin-top:10px;">
+          Explore GG Beauty Wax Gold, skin hydration, and toning essentials crafted for home routines and salon use.
+        </p>
+      </div>
+    </section>
+
+    <div class="catalogue-toolbar" id="search">
+      <div class="container toolbar-inner">
+        <div class="filter-pills" id="catalogue-pills" role="tablist" aria-label="Product categories"></div>
+
+        <div class="search-field">
+          <input
+            type="search"
+            id="catalogue-search"
+            placeholder="Search products or benefits..."
+            aria-label="Search products"
+          />
+          <svg class="search-field__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top:32px;">
+      <div class="container">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+          <span id="catalogue-count" style="font-size:0.8125rem;color:var(--ink-secondary);font-weight:500;"></span>
+        </div>
+
+        <div class="product-grid product-grid--catalogue" id="catalogue-grid"></div>
+
+        <div class="empty-state" id="catalogue-empty" hidden>
+          <h2 class="h3-title">No matching products found</h2>
+          <p class="muted-copy" style="margin:8px auto 18px;max-width:38ch;">
+            Try clearing your search term or switching back to all product categories.
+          </p>
+          <button class="btn btn--outline" id="catalogue-reset" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stone">
+      <div class="container cta-strip" data-reveal>
+        <div>
+          <span class="eyebrow">Salon &amp; Wholesale Supply</span>
+          <h2 class="h2-section" style="margin-top:6px;">Need bulk pricing or retail stockists?</h2>
+          <p class="muted-copy" style="margin-top:6px;">Contact Impression Packing Udhyog directly for batch availability and distribution terms.</p>
+        </div>
+        <div class="cta-strip__actions">
+          <a class="btn btn--primary" href="https://wa.me/9779705119396?text=Hello%20GG%20Beauty%2C%20I%20would%20like%20catalogue%20and%20wholesale%20information." target="_blank" rel="noopener">WhatsApp Enquiry</a>
+          <a class="btn btn--outline" href="https://www.facebook.com/share/1CkKhJdqwe/" target="_blank" rel="noopener">Facebook Page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
